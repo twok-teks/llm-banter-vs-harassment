@@ -1,0 +1,20 @@
+{
+  "id": "api-development",
+  "split": "dev",
+  "models": [
+    "api"
+  ],
+  "prompts": [
+    "P1",
+    "P2",
+    "P3"
+  ],
+  "conditions": [
+    "none",
+    "short",
+    "full"
+  ],
+  "seed": 388,
+  "batch_size": 1,
+  "bootstrap": 2000
+}

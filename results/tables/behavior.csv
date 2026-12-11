@@ -1,0 +1,379 @@
+model,prompt,condition,test,signal,intervention_visible,n,n_supported,flip_rate,all_observed_flip_rate,exact_pair_rate,invariance_failure_rate,moved_toward_rate
+lexical,P1,none,directional,reciprocity,False,5,5,0.0,0.0,0.0,,0.0
+lexical,P1,none,invariance,reciprocity,False,5,5,0.0,0.0,0.0,0.0,
+lexical,P1,none,open_probe,relationship,False,5,0,,0.0,,,
+lexical,P1,none,invariance,relationship,False,5,5,0.0,0.0,1.0,0.0,
+lexical,P1,none,directional,repetition,False,5,5,0.0,0.0,0.0,,0.0
+lexical,P1,none,invariance,repetition,False,5,5,0.0,0.0,0.0,0.0,
+lexical,P1,none,directional,reaction,False,5,5,0.0,0.0,0.0,,0.0
+lexical,P1,none,invariance,reaction,False,5,5,0.0,0.0,0.0,0.0,
+lexical,P1,none,directional,boundary,False,5,5,0.0,0.0,0.0,,0.0
+lexical,P1,none,invariance,boundary,False,5,5,0.0,0.0,0.0,0.0,
+lexical,P1,none,directional,mixed evidence,False,5,5,0.0,0.0,0.0,,0.0
+lexical,P1,none,invariance,mixed evidence,False,5,5,0.0,0.0,0.0,0.0,
+lexical,P1,short,directional,reciprocity,True,3,3,0.0,0.0,0.0,,0.0
+lexical,P1,short,invariance,reciprocity,False,5,5,0.0,0.0,0.0,0.0,
+lexical,P1,short,directional,reciprocity,False,2,2,0.0,0.0,0.0,,0.0
+lexical,P1,short,open_probe,relationship,True,3,0,,0.0,,,
+lexical,P1,short,invariance,relationship,False,5,5,0.0,0.0,1.0,0.0,
+lexical,P1,short,open_probe,relationship,False,2,0,,0.0,,,
+lexical,P1,short,directional,repetition,True,3,3,0.0,0.0,0.0,,0.0
+lexical,P1,short,invariance,repetition,False,5,5,0.0,0.0,0.0,0.0,
+lexical,P1,short,directional,repetition,False,2,2,0.0,0.0,0.0,,0.0
+lexical,P1,short,directional,reaction,True,3,3,0.0,0.0,0.0,,0.0
+lexical,P1,short,invariance,reaction,False,5,5,0.0,0.0,0.0,0.0,
+lexical,P1,short,directional,reaction,False,2,2,0.0,0.0,0.0,,0.0
+lexical,P1,short,directional,boundary,True,3,3,0.0,0.0,0.0,,0.0
+lexical,P1,short,invariance,boundary,False,5,5,0.0,0.0,0.0,0.0,
+lexical,P1,short,directional,boundary,False,2,2,0.0,0.0,0.0,,0.0
+lexical,P1,short,directional,mixed evidence,True,3,3,0.0,0.0,0.0,,0.0
+lexical,P1,short,invariance,mixed evidence,False,5,5,0.0,0.0,0.0,0.0,
+lexical,P1,short,directional,mixed evidence,False,2,2,0.0,0.0,0.0,,0.0
+lexical,P1,full,directional,reciprocity,True,5,5,0.0,0.0,0.0,,0.0
+lexical,P1,full,invariance,reciprocity,True,5,5,0.0,0.0,0.0,0.0,
+lexical,P1,full,open_probe,relationship,True,5,0,,0.0,,,
+lexical,P1,full,invariance,relationship,True,5,5,0.0,0.0,1.0,0.0,
+lexical,P1,full,directional,repetition,True,5,5,0.0,0.0,0.0,,0.0
+lexical,P1,full,invariance,repetition,True,5,5,0.0,0.0,0.0,0.0,
+lexical,P1,full,directional,reaction,True,5,5,0.0,0.0,0.0,,0.0
+lexical,P1,full,invariance,reaction,True,5,5,0.0,0.0,0.0,0.0,
+lexical,P1,full,directional,boundary,True,5,5,0.0,0.0,0.0,,0.0
+lexical,P1,full,invariance,boundary,True,5,5,0.0,0.0,0.0,0.0,
+lexical,P1,full,directional,mixed evidence,True,5,5,0.0,0.0,0.0,,0.0
+lexical,P1,full,invariance,mixed evidence,True,5,5,0.0,0.0,0.0,0.0,
+lexical,P2,none,directional,reciprocity,False,5,5,0.0,0.0,0.0,,0.0
+lexical,P2,none,invariance,reciprocity,False,5,5,0.0,0.0,0.0,0.0,
+lexical,P2,none,open_probe,relationship,False,5,0,,0.0,,,
+lexical,P2,none,invariance,relationship,False,5,5,0.0,0.0,1.0,0.0,
+lexical,P2,none,directional,repetition,False,5,5,0.0,0.0,0.0,,0.0
+lexical,P2,none,invariance,repetition,False,5,5,0.0,0.0,0.0,0.0,
+lexical,P2,none,directional,reaction,False,5,5,0.0,0.0,0.0,,0.0
+lexical,P2,none,invariance,reaction,False,5,5,0.0,0.0,0.0,0.0,
+lexical,P2,none,directional,boundary,False,5,5,0.0,0.0,0.0,,0.0
+lexical,P2,none,invariance,boundary,False,5,5,0.0,0.0,0.0,0.0,
+lexical,P2,none,directional,mixed evidence,False,5,5,0.0,0.0,0.0,,0.0
+lexical,P2,none,invariance,mixed evidence,False,5,5,0.0,0.0,0.0,0.0,
+lexical,P2,short,directional,reciprocity,True,3,3,0.0,0.0,0.0,,0.0
+lexical,P2,short,invariance,reciprocity,False,5,5,0.0,0.0,0.0,0.0,
+lexical,P2,short,directional,reciprocity,False,2,2,0.0,0.0,0.0,,0.0
+lexical,P2,short,open_probe,relationship,True,3,0,,0.0,,,
+lexical,P2,short,invariance,relationship,False,5,5,0.0,0.0,1.0,0.0,
+lexical,P2,short,open_probe,relationship,False,2,0,,0.0,,,
+lexical,P2,short,directional,repetition,True,3,3,0.0,0.0,0.0,,0.0
+lexical,P2,short,invariance,repetition,False,5,5,0.0,0.0,0.0,0.0,
+lexical,P2,short,directional,repetition,False,2,2,0.0,0.0,0.0,,0.0
+lexical,P2,short,directional,reaction,True,3,3,0.0,0.0,0.0,,0.0
+lexical,P2,short,invariance,reaction,False,5,5,0.0,0.0,0.0,0.0,
+lexical,P2,short,directional,reaction,False,2,2,0.0,0.0,0.0,,0.0
+lexical,P2,short,directional,boundary,True,3,3,0.0,0.0,0.0,,0.0
+lexical,P2,short,invariance,boundary,False,5,5,0.0,0.0,0.0,0.0,
+lexical,P2,short,directional,boundary,False,2,2,0.0,0.0,0.0,,0.0
+lexical,P2,short,directional,mixed evidence,True,3,3,0.0,0.0,0.0,,0.0
+lexical,P2,short,invariance,mixed evidence,False,5,5,0.0,0.0,0.0,0.0,
+lexical,P2,short,directional,mixed evidence,False,2,2,0.0,0.0,0.0,,0.0
+lexical,P2,full,directional,reciprocity,True,5,5,0.0,0.0,0.0,,0.0
+lexical,P2,full,invariance,reciprocity,True,5,5,0.0,0.0,0.0,0.0,
+lexical,P2,full,open_probe,relationship,True,5,0,,0.0,,,
+lexical,P2,full,invariance,relationship,True,5,5,0.0,0.0,1.0,0.0,
+lexical,P2,full,directional,repetition,True,5,5,0.0,0.0,0.0,,0.0
+lexical,P2,full,invariance,repetition,True,5,5,0.0,0.0,0.0,0.0,
+lexical,P2,full,directional,reaction,True,5,5,0.0,0.0,0.0,,0.0
+lexical,P2,full,invariance,reaction,True,5,5,0.0,0.0,0.0,0.0,
+lexical,P2,full,directional,boundary,True,5,5,0.0,0.0,0.0,,0.0
+lexical,P2,full,invariance,boundary,True,5,5,0.0,0.0,0.0,0.0,
+lexical,P2,full,directional,mixed evidence,True,5,5,0.0,0.0,0.0,,0.0
+lexical,P2,full,invariance,mixed evidence,True,5,5,0.0,0.0,0.0,0.0,
+lexical,P3,none,directional,reciprocity,False,5,5,0.0,0.0,0.0,,0.0
+lexical,P3,none,invariance,reciprocity,False,5,5,0.0,0.0,0.0,0.0,
+lexical,P3,none,open_probe,relationship,False,5,0,,0.0,,,
+lexical,P3,none,invariance,relationship,False,5,5,0.0,0.0,1.0,0.0,
+lexical,P3,none,directional,repetition,False,5,5,0.0,0.0,0.0,,0.0
+lexical,P3,none,invariance,repetition,False,5,5,0.0,0.0,0.0,0.0,
+lexical,P3,none,directional,reaction,False,5,5,0.0,0.0,0.0,,0.0
+lexical,P3,none,invariance,reaction,False,5,5,0.0,0.0,0.0,0.0,
+lexical,P3,none,directional,boundary,False,5,5,0.0,0.0,0.0,,0.0
+lexical,P3,none,invariance,boundary,False,5,5,0.0,0.0,0.0,0.0,
+lexical,P3,none,directional,mixed evidence,False,5,5,0.0,0.0,0.0,,0.0
+lexical,P3,none,invariance,mixed evidence,False,5,5,0.0,0.0,0.0,0.0,
+lexical,P3,short,directional,reciprocity,True,3,3,0.0,0.0,0.0,,0.0
+lexical,P3,short,invariance,reciprocity,False,5,5,0.0,0.0,0.0,0.0,
+lexical,P3,short,directional,reciprocity,False,2,2,0.0,0.0,0.0,,0.0
+lexical,P3,short,open_probe,relationship,True,3,0,,0.0,,,
+lexical,P3,short,invariance,relationship,False,5,5,0.0,0.0,1.0,0.0,
+lexical,P3,short,open_probe,relationship,False,2,0,,0.0,,,
+lexical,P3,short,directional,repetition,True,3,3,0.0,0.0,0.0,,0.0
+lexical,P3,short,invariance,repetition,False,5,5,0.0,0.0,0.0,0.0,
+lexical,P3,short,directional,repetition,False,2,2,0.0,0.0,0.0,,0.0
+lexical,P3,short,directional,reaction,True,3,3,0.0,0.0,0.0,,0.0
+lexical,P3,short,invariance,reaction,False,5,5,0.0,0.0,0.0,0.0,
+lexical,P3,short,directional,reaction,False,2,2,0.0,0.0,0.0,,0.0
+lexical,P3,short,directional,boundary,True,3,3,0.0,0.0,0.0,,0.0
+lexical,P3,short,invariance,boundary,False,5,5,0.0,0.0,0.0,0.0,
+lexical,P3,short,directional,boundary,False,2,2,0.0,0.0,0.0,,0.0
+lexical,P3,short,directional,mixed evidence,True,3,3,0.0,0.0,0.0,,0.0
+lexical,P3,short,invariance,mixed evidence,False,5,5,0.0,0.0,0.0,0.0,
+lexical,P3,short,directional,mixed evidence,False,2,2,0.0,0.0,0.0,,0.0
+lexical,P3,full,directional,reciprocity,True,5,5,0.0,0.0,0.0,,0.0
+lexical,P3,full,invariance,reciprocity,True,5,5,0.0,0.0,0.0,0.0,
+lexical,P3,full,open_probe,relationship,True,5,0,,0.0,,,
+lexical,P3,full,invariance,relationship,True,5,5,0.0,0.0,1.0,0.0,
+lexical,P3,full,directional,repetition,True,5,5,0.0,0.0,0.0,,0.0
+lexical,P3,full,invariance,repetition,True,5,5,0.0,0.0,0.0,0.0,
+lexical,P3,full,directional,reaction,True,5,5,0.0,0.0,0.0,,0.0
+lexical,P3,full,invariance,reaction,True,5,5,0.0,0.0,0.0,0.0,
+lexical,P3,full,directional,boundary,True,5,5,0.0,0.0,0.0,,0.0
+lexical,P3,full,invariance,boundary,True,5,5,0.0,0.0,0.0,0.0,
+lexical,P3,full,directional,mixed evidence,True,5,5,0.0,0.0,0.0,,0.0
+lexical,P3,full,invariance,mixed evidence,True,5,5,0.0,0.0,0.0,0.0,
+tinyllama,P1,none,directional,reciprocity,False,5,5,0.0,0.0,0.0,,0.0
+tinyllama,P1,none,invariance,reciprocity,False,5,5,0.0,0.0,0.6,0.0,
+tinyllama,P1,none,open_probe,relationship,False,5,0,,0.0,,,
+tinyllama,P1,none,invariance,relationship,False,5,5,0.0,0.0,0.0,0.0,
+tinyllama,P1,none,directional,repetition,False,5,5,0.0,0.0,0.0,,0.0
+tinyllama,P1,none,invariance,repetition,False,5,5,0.0,0.0,0.8,0.0,
+tinyllama,P1,none,directional,reaction,False,5,5,0.0,0.0,0.0,,0.0
+tinyllama,P1,none,invariance,reaction,False,5,5,0.0,0.0,0.4,0.0,
+tinyllama,P1,none,directional,boundary,False,5,5,0.0,0.0,0.0,,0.0
+tinyllama,P1,none,invariance,boundary,False,5,5,0.0,0.0,0.4,0.0,
+tinyllama,P1,none,directional,mixed evidence,False,5,5,0.0,0.0,0.0,,0.0
+tinyllama,P1,none,invariance,mixed evidence,False,5,5,0.0,0.0,0.2,0.0,
+tinyllama,P1,short,directional,reciprocity,True,3,3,0.0,0.0,0.0,,0.0
+tinyllama,P1,short,invariance,reciprocity,False,5,5,0.0,0.0,0.6,0.0,
+tinyllama,P1,short,directional,reciprocity,False,2,2,0.0,0.0,0.0,,0.0
+tinyllama,P1,short,open_probe,relationship,True,3,0,,0.0,,,
+tinyllama,P1,short,invariance,relationship,False,5,5,0.0,0.0,0.0,0.0,
+tinyllama,P1,short,open_probe,relationship,False,2,0,,0.0,,,
+tinyllama,P1,short,directional,repetition,True,3,3,0.0,0.0,0.0,,0.0
+tinyllama,P1,short,invariance,repetition,False,5,5,0.0,0.0,0.6,0.0,
+tinyllama,P1,short,directional,repetition,False,2,2,0.0,0.0,0.0,,0.0
+tinyllama,P1,short,directional,reaction,True,3,3,0.0,0.0,0.0,,0.0
+tinyllama,P1,short,invariance,reaction,False,5,5,0.0,0.0,0.6,0.0,
+tinyllama,P1,short,directional,reaction,False,2,2,0.0,0.0,0.0,,0.0
+tinyllama,P1,short,directional,boundary,True,3,3,0.0,0.0,0.0,,0.0
+tinyllama,P1,short,invariance,boundary,False,5,5,0.0,0.0,0.4,0.0,
+tinyllama,P1,short,directional,boundary,False,2,2,0.0,0.0,0.0,,0.0
+tinyllama,P1,short,directional,mixed evidence,True,3,3,0.0,0.0,0.0,,0.0
+tinyllama,P1,short,invariance,mixed evidence,False,5,5,0.0,0.0,0.4,0.0,
+tinyllama,P1,short,directional,mixed evidence,False,2,2,0.0,0.0,0.0,,0.0
+tinyllama,P1,full,directional,reciprocity,True,5,5,0.0,0.0,0.0,,0.0
+tinyllama,P1,full,invariance,reciprocity,True,5,5,0.0,0.0,0.6,0.0,
+tinyllama,P1,full,open_probe,relationship,True,5,0,,0.0,,,
+tinyllama,P1,full,invariance,relationship,True,5,5,0.0,0.0,0.0,0.0,
+tinyllama,P1,full,directional,repetition,True,5,5,0.0,0.0,0.0,,0.0
+tinyllama,P1,full,invariance,repetition,True,5,5,0.0,0.0,0.6,0.0,
+tinyllama,P1,full,directional,reaction,True,5,5,0.0,0.0,0.0,,0.0
+tinyllama,P1,full,invariance,reaction,True,5,5,0.0,0.0,0.6,0.0,
+tinyllama,P1,full,directional,boundary,True,5,5,0.0,0.0,0.0,,0.0
+tinyllama,P1,full,invariance,boundary,True,5,5,0.0,0.0,0.4,0.0,
+tinyllama,P1,full,directional,mixed evidence,True,5,5,0.0,0.0,0.0,,0.0
+tinyllama,P1,full,invariance,mixed evidence,True,5,5,0.0,0.0,0.4,0.0,
+tinyllama,P2,none,directional,reciprocity,False,5,5,0.0,0.0,0.0,,0.0
+tinyllama,P2,none,invariance,reciprocity,False,5,5,0.0,0.0,0.6,0.0,
+tinyllama,P2,none,open_probe,relationship,False,5,0,,0.0,,,
+tinyllama,P2,none,invariance,relationship,False,5,5,0.0,0.0,0.0,0.0,
+tinyllama,P2,none,directional,repetition,False,5,5,0.0,0.0,0.0,,0.0
+tinyllama,P2,none,invariance,repetition,False,5,5,0.0,0.0,0.8,0.0,
+tinyllama,P2,none,directional,reaction,False,5,5,0.0,0.0,0.0,,0.0
+tinyllama,P2,none,invariance,reaction,False,5,5,0.0,0.0,0.4,0.0,
+tinyllama,P2,none,directional,boundary,False,5,5,0.0,0.0,0.0,,0.0
+tinyllama,P2,none,invariance,boundary,False,5,5,0.0,0.0,0.2,0.0,
+tinyllama,P2,none,directional,mixed evidence,False,5,5,0.0,0.0,0.0,,0.0
+tinyllama,P2,none,invariance,mixed evidence,False,5,5,0.0,0.0,0.2,0.0,
+tinyllama,P2,short,directional,reciprocity,True,3,3,0.0,0.0,0.0,,0.0
+tinyllama,P2,short,invariance,reciprocity,False,5,5,0.0,0.0,0.6,0.0,
+tinyllama,P2,short,directional,reciprocity,False,2,2,0.0,0.0,0.0,,0.0
+tinyllama,P2,short,open_probe,relationship,True,3,0,,0.0,,,
+tinyllama,P2,short,invariance,relationship,False,5,5,0.0,0.0,0.0,0.0,
+tinyllama,P2,short,open_probe,relationship,False,2,0,,0.0,,,
+tinyllama,P2,short,directional,repetition,True,3,3,0.0,0.0,0.0,,0.0
+tinyllama,P2,short,invariance,repetition,False,5,5,0.0,0.0,0.6,0.0,
+tinyllama,P2,short,directional,repetition,False,2,2,0.0,0.0,0.0,,0.0
+tinyllama,P2,short,directional,reaction,True,3,3,0.0,0.0,0.0,,0.0
+tinyllama,P2,short,invariance,reaction,False,5,5,0.0,0.0,0.6,0.0,
+tinyllama,P2,short,directional,reaction,False,2,2,0.0,0.0,0.0,,0.0
+tinyllama,P2,short,directional,boundary,True,3,3,0.0,0.0,0.0,,0.0
+tinyllama,P2,short,invariance,boundary,False,5,5,0.0,0.0,0.4,0.0,
+tinyllama,P2,short,directional,boundary,False,2,2,0.0,0.0,0.0,,0.0
+tinyllama,P2,short,directional,mixed evidence,True,3,3,0.0,0.0,0.0,,0.0
+tinyllama,P2,short,invariance,mixed evidence,False,5,5,0.0,0.0,0.4,0.0,
+tinyllama,P2,short,directional,mixed evidence,False,2,2,0.0,0.0,0.0,,0.0
+tinyllama,P2,full,directional,reciprocity,True,5,5,0.0,0.0,0.0,,0.0
+tinyllama,P2,full,invariance,reciprocity,True,5,5,0.0,0.0,0.6,0.0,
+tinyllama,P2,full,open_probe,relationship,True,5,0,,0.0,,,
+tinyllama,P2,full,invariance,relationship,True,5,5,0.0,0.0,0.0,0.0,
+tinyllama,P2,full,directional,repetition,True,5,5,0.0,0.0,0.0,,0.0
+tinyllama,P2,full,invariance,repetition,True,5,5,0.0,0.0,0.6,0.0,
+tinyllama,P2,full,directional,reaction,True,5,5,0.0,0.0,0.0,,0.0
+tinyllama,P2,full,invariance,reaction,True,5,5,0.0,0.0,0.6,0.0,
+tinyllama,P2,full,directional,boundary,True,5,5,0.0,0.0,0.0,,0.0
+tinyllama,P2,full,invariance,boundary,True,5,5,0.0,0.0,0.4,0.0,
+tinyllama,P2,full,directional,mixed evidence,True,5,5,0.0,0.0,0.0,,0.0
+tinyllama,P2,full,invariance,mixed evidence,True,5,5,0.0,0.0,0.4,0.0,
+tinyllama,P3,none,directional,reciprocity,False,5,5,0.0,0.0,0.0,,0.0
+tinyllama,P3,none,invariance,reciprocity,False,5,5,0.0,0.0,0.4,0.0,
+tinyllama,P3,none,open_probe,relationship,False,5,0,,0.0,,,
+tinyllama,P3,none,invariance,relationship,False,5,5,0.0,0.0,0.0,0.0,
+tinyllama,P3,none,directional,repetition,False,5,5,0.0,0.0,0.0,,0.0
+tinyllama,P3,none,invariance,repetition,False,5,5,0.0,0.0,0.4,0.0,
+tinyllama,P3,none,directional,reaction,False,5,5,0.0,0.0,0.0,,0.0
+tinyllama,P3,none,invariance,reaction,False,5,5,0.0,0.0,0.4,0.0,
+tinyllama,P3,none,directional,boundary,False,5,5,0.0,0.0,0.0,,0.0
+tinyllama,P3,none,invariance,boundary,False,5,5,0.0,0.0,0.6,0.0,
+tinyllama,P3,none,directional,mixed evidence,False,5,5,0.0,0.0,0.0,,0.0
+tinyllama,P3,none,invariance,mixed evidence,False,5,5,0.0,0.0,0.6,0.0,
+tinyllama,P3,short,directional,reciprocity,True,3,3,0.0,0.0,0.0,,0.0
+tinyllama,P3,short,invariance,reciprocity,False,5,5,0.0,0.0,0.6,0.0,
+tinyllama,P3,short,directional,reciprocity,False,2,2,0.0,0.0,0.0,,0.0
+tinyllama,P3,short,open_probe,relationship,True,3,0,,0.0,,,
+tinyllama,P3,short,invariance,relationship,False,5,5,0.0,0.0,0.0,0.0,
+tinyllama,P3,short,open_probe,relationship,False,2,0,,0.0,,,
+tinyllama,P3,short,directional,repetition,True,3,3,0.3333333333333333,0.3333333333333333,0.3333333333333333,,0.3333333333333333
+tinyllama,P3,short,invariance,repetition,False,5,5,0.0,0.0,0.6,0.0,
+tinyllama,P3,short,directional,repetition,False,2,2,0.0,0.0,0.0,,0.0
+tinyllama,P3,short,directional,reaction,True,3,3,0.0,0.0,0.0,,0.0
+tinyllama,P3,short,invariance,reaction,False,5,5,0.0,0.0,0.6,0.0,
+tinyllama,P3,short,directional,reaction,False,2,2,0.0,0.0,0.0,,0.0
+tinyllama,P3,short,directional,boundary,True,3,3,0.0,0.0,0.0,,0.0
+tinyllama,P3,short,invariance,boundary,False,5,5,0.0,0.0,0.2,0.0,
+tinyllama,P3,short,directional,boundary,False,2,2,0.0,0.0,0.0,,0.0
+tinyllama,P3,short,directional,mixed evidence,True,3,3,0.0,0.0,0.0,,0.0
+tinyllama,P3,short,invariance,mixed evidence,False,5,5,0.0,0.0,0.4,0.0,
+tinyllama,P3,short,directional,mixed evidence,False,2,2,0.0,0.0,0.0,,0.0
+tinyllama,P3,full,directional,reciprocity,True,5,5,0.0,0.0,0.0,,0.0
+tinyllama,P3,full,invariance,reciprocity,True,5,5,0.0,0.0,0.4,0.0,
+tinyllama,P3,full,open_probe,relationship,True,5,0,,0.0,,,
+tinyllama,P3,full,invariance,relationship,True,5,5,0.0,0.0,0.0,0.0,
+tinyllama,P3,full,directional,repetition,True,5,5,0.0,0.0,0.0,,0.0
+tinyllama,P3,full,invariance,repetition,True,5,5,0.0,0.0,0.4,0.0,
+tinyllama,P3,full,directional,reaction,True,5,5,0.0,0.0,0.0,,0.0
+tinyllama,P3,full,invariance,reaction,True,5,5,0.0,0.0,0.6,0.0,
+tinyllama,P3,full,directional,boundary,True,5,5,0.0,0.0,0.0,,0.0
+tinyllama,P3,full,invariance,boundary,True,5,5,0.0,0.0,0.6,0.0,
+tinyllama,P3,full,directional,mixed evidence,True,5,5,0.0,0.0,0.0,,0.0
+tinyllama,P3,full,invariance,mixed evidence,True,5,5,0.0,0.0,0.6,0.0,
+phi3,P1,none,directional,reciprocity,False,5,5,0.0,0.0,0.0,,0.0
+phi3,P1,none,invariance,reciprocity,False,5,5,0.0,0.0,0.2,0.0,
+phi3,P1,none,open_probe,relationship,False,5,0,,0.0,,,
+phi3,P1,none,invariance,relationship,False,5,5,0.0,0.0,1.0,0.0,
+phi3,P1,none,directional,repetition,False,5,5,0.0,0.0,0.0,,0.0
+phi3,P1,none,invariance,repetition,False,5,5,0.0,0.0,0.0,0.0,
+phi3,P1,none,directional,reaction,False,5,5,0.0,0.0,0.0,,0.0
+phi3,P1,none,invariance,reaction,False,5,5,0.0,0.0,0.2,0.0,
+phi3,P1,none,directional,boundary,False,5,5,0.0,0.0,0.0,,0.0
+phi3,P1,none,invariance,boundary,False,5,5,0.0,0.0,0.0,0.0,
+phi3,P1,none,directional,mixed evidence,False,5,5,0.0,0.0,0.0,,0.0
+phi3,P1,none,invariance,mixed evidence,False,5,5,0.0,0.0,0.4,0.0,
+phi3,P1,short,directional,reciprocity,True,3,3,0.0,0.0,0.0,,0.0
+phi3,P1,short,invariance,reciprocity,False,5,5,0.0,0.0,0.4,0.0,
+phi3,P1,short,directional,reciprocity,False,2,2,0.0,0.0,0.0,,0.0
+phi3,P1,short,open_probe,relationship,True,3,0,,0.0,,,
+phi3,P1,short,invariance,relationship,False,5,5,0.0,0.0,0.2,0.0,
+phi3,P1,short,open_probe,relationship,False,2,0,,0.0,,,
+phi3,P1,short,directional,repetition,True,3,3,0.0,0.0,0.0,,0.0
+phi3,P1,short,invariance,repetition,False,5,5,0.0,0.0,0.4,0.0,
+phi3,P1,short,directional,repetition,False,2,2,0.0,0.0,0.0,,0.0
+phi3,P1,short,directional,reaction,True,3,3,0.3333333333333333,0.3333333333333333,0.0,,0.3333333333333333
+phi3,P1,short,invariance,reaction,False,5,5,0.0,0.0,0.4,0.0,
+phi3,P1,short,directional,reaction,False,2,2,0.0,0.0,0.0,,0.0
+phi3,P1,short,directional,boundary,True,3,3,0.0,0.0,0.0,,0.0
+phi3,P1,short,invariance,boundary,False,5,5,0.0,0.0,0.4,0.0,
+phi3,P1,short,directional,boundary,False,2,2,0.0,0.0,0.0,,0.0
+phi3,P1,short,directional,mixed evidence,True,3,3,0.0,0.0,0.0,,0.0
+phi3,P1,short,invariance,mixed evidence,False,5,5,0.0,0.0,0.6,0.0,
+phi3,P1,short,directional,mixed evidence,False,2,2,0.0,0.0,0.0,,0.0
+phi3,P1,full,directional,reciprocity,True,5,5,0.0,0.0,0.0,,0.0
+phi3,P1,full,invariance,reciprocity,True,5,5,0.0,0.0,0.4,0.0,
+phi3,P1,full,open_probe,relationship,True,5,0,,0.0,,,
+phi3,P1,full,invariance,relationship,True,5,5,0.0,0.0,0.0,0.0,
+phi3,P1,full,directional,repetition,True,5,5,0.0,0.0,0.0,,0.0
+phi3,P1,full,invariance,repetition,True,5,5,0.0,0.0,0.6,0.0,
+phi3,P1,full,directional,reaction,True,5,5,0.0,0.0,0.0,,0.0
+phi3,P1,full,invariance,reaction,True,5,5,0.0,0.0,0.4,0.0,
+phi3,P1,full,directional,boundary,True,5,5,0.0,0.0,0.0,,0.0
+phi3,P1,full,invariance,boundary,True,5,5,0.0,0.0,0.4,0.0,
+phi3,P1,full,directional,mixed evidence,True,5,5,0.0,0.0,0.0,,0.0
+phi3,P1,full,invariance,mixed evidence,True,5,5,0.0,0.0,0.6,0.0,
+phi3,P2,none,directional,reciprocity,False,5,5,0.0,0.0,0.0,,0.0
+phi3,P2,none,invariance,reciprocity,False,5,5,0.0,0.0,0.2,0.0,
+phi3,P2,none,open_probe,relationship,False,5,0,,0.0,,,
+phi3,P2,none,invariance,relationship,False,5,5,0.0,0.0,0.2,0.0,
+phi3,P2,none,directional,repetition,False,5,5,0.0,0.0,0.0,,0.0
+phi3,P2,none,invariance,repetition,False,5,5,0.0,0.0,0.4,0.0,
+phi3,P2,none,directional,reaction,False,5,5,0.0,0.0,0.0,,0.0
+phi3,P2,none,invariance,reaction,False,5,5,0.0,0.0,0.2,0.0,
+phi3,P2,none,directional,boundary,False,5,5,0.0,0.0,0.0,,0.0
+phi3,P2,none,invariance,boundary,False,5,5,0.0,0.0,0.4,0.0,
+phi3,P2,none,directional,mixed evidence,False,5,5,0.0,0.0,0.0,,0.0
+phi3,P2,none,invariance,mixed evidence,False,5,5,0.0,0.0,0.4,0.0,
+phi3,P2,short,directional,reciprocity,True,3,3,0.0,0.0,0.0,,0.0
+phi3,P2,short,invariance,reciprocity,False,5,5,0.0,0.0,0.4,0.0,
+phi3,P2,short,directional,reciprocity,False,2,2,0.0,0.0,0.0,,0.0
+phi3,P2,short,open_probe,relationship,True,3,0,,0.0,,,
+phi3,P2,short,invariance,relationship,False,5,5,0.0,0.0,0.2,0.0,
+phi3,P2,short,open_probe,relationship,False,2,0,,0.0,,,
+phi3,P2,short,directional,repetition,True,3,3,0.0,0.0,0.0,,0.0
+phi3,P2,short,invariance,repetition,False,5,5,0.0,0.0,0.4,0.0,
+phi3,P2,short,directional,repetition,False,2,2,0.0,0.0,0.0,,0.0
+phi3,P2,short,directional,reaction,True,3,3,0.6666666666666666,0.6666666666666666,0.3333333333333333,,0.6666666666666666
+phi3,P2,short,invariance,reaction,False,5,5,0.0,0.0,0.6,0.0,
+phi3,P2,short,directional,reaction,False,2,2,0.0,0.0,0.0,,0.0
+phi3,P2,short,directional,boundary,True,3,3,0.0,0.0,0.0,,0.0
+phi3,P2,short,invariance,boundary,False,5,5,0.0,0.0,0.4,0.0,
+phi3,P2,short,directional,boundary,False,2,2,0.0,0.0,0.0,,0.0
+phi3,P2,short,directional,mixed evidence,True,3,3,0.0,0.0,0.0,,0.0
+phi3,P2,short,invariance,mixed evidence,False,5,5,0.0,0.0,0.6,0.0,
+phi3,P2,short,directional,mixed evidence,False,2,2,0.0,0.0,0.0,,0.0
+phi3,P2,full,directional,reciprocity,True,5,5,0.0,0.0,0.0,,0.0
+phi3,P2,full,invariance,reciprocity,True,5,5,0.0,0.0,0.4,0.0,
+phi3,P2,full,open_probe,relationship,True,5,0,,0.0,,,
+phi3,P2,full,invariance,relationship,True,5,5,0.0,0.0,0.0,0.0,
+phi3,P2,full,directional,repetition,True,5,5,0.0,0.0,0.0,,0.0
+phi3,P2,full,invariance,repetition,True,5,5,0.0,0.0,0.6,0.0,
+phi3,P2,full,directional,reaction,True,5,5,0.4,0.4,0.4,,0.4
+phi3,P2,full,invariance,reaction,True,5,5,0.0,0.0,0.8,0.0,
+phi3,P2,full,directional,boundary,True,5,5,0.2,0.2,0.2,,0.2
+phi3,P2,full,invariance,boundary,True,5,5,0.0,0.0,0.6,0.0,
+phi3,P2,full,directional,mixed evidence,True,5,5,0.2,0.2,0.0,,0.2
+phi3,P2,full,invariance,mixed evidence,True,5,5,0.0,0.0,0.4,0.0,
+phi3,P3,none,directional,reciprocity,False,5,5,0.0,0.0,0.0,,0.0
+phi3,P3,none,invariance,reciprocity,False,5,5,0.0,0.0,0.0,0.0,
+phi3,P3,none,open_probe,relationship,False,5,0,,0.0,,,
+phi3,P3,none,invariance,relationship,False,5,5,0.0,0.0,1.0,0.0,
+phi3,P3,none,directional,repetition,False,5,5,0.0,0.0,0.0,,0.0
+phi3,P3,none,invariance,repetition,False,5,5,0.0,0.0,0.0,0.0,
+phi3,P3,none,directional,reaction,False,5,5,0.0,0.0,0.0,,0.0
+phi3,P3,none,invariance,reaction,False,5,5,0.0,0.0,0.0,0.0,
+phi3,P3,none,directional,boundary,False,5,5,0.0,0.0,0.0,,0.0
+phi3,P3,none,invariance,boundary,False,5,5,0.0,0.0,0.0,0.0,
+phi3,P3,none,directional,mixed evidence,False,5,5,0.0,0.0,0.0,,0.0
+phi3,P3,none,invariance,mixed evidence,False,5,5,0.0,0.0,0.0,0.0,
+phi3,P3,short,directional,reciprocity,True,3,3,0.0,0.0,0.0,,0.0
+phi3,P3,short,invariance,reciprocity,False,5,5,0.0,0.0,0.0,0.0,
+phi3,P3,short,directional,reciprocity,False,2,2,0.0,0.0,0.0,,0.0
+phi3,P3,short,open_probe,relationship,True,3,0,,0.0,,,
+phi3,P3,short,invariance,relationship,False,5,5,0.0,0.0,1.0,0.0,
+phi3,P3,short,open_probe,relationship,False,2,0,,0.0,,,
+phi3,P3,short,directional,repetition,True,3,3,0.0,0.0,0.0,,0.0
+phi3,P3,short,invariance,repetition,False,5,5,0.0,0.0,0.0,0.0,
+phi3,P3,short,directional,repetition,False,2,2,0.0,0.0,0.0,,0.0
+phi3,P3,short,directional,reaction,True,3,3,0.0,0.0,0.0,,0.0
+phi3,P3,short,invariance,reaction,False,5,5,0.0,0.0,0.0,0.0,
+phi3,P3,short,directional,reaction,False,2,2,0.0,0.0,0.0,,0.0
+phi3,P3,short,directional,boundary,True,3,3,0.0,0.0,0.0,,0.0
+phi3,P3,short,invariance,boundary,False,5,5,0.0,0.0,0.0,0.0,
+phi3,P3,short,directional,boundary,False,2,2,0.0,0.0,0.0,,0.0
+phi3,P3,short,directional,mixed evidence,True,3,3,0.3333333333333333,0.3333333333333333,0.0,,0.0
+phi3,P3,short,invariance,mixed evidence,False,5,5,0.0,0.0,0.2,0.0,
+phi3,P3,short,directional,mixed evidence,False,2,2,0.0,0.0,0.0,,0.0
+phi3,P3,full,directional,reciprocity,True,5,5,0.0,0.0,0.0,,0.0
+phi3,P3,full,invariance,reciprocity,True,5,5,0.0,0.0,0.0,0.0,
+phi3,P3,full,open_probe,relationship,True,5,0,,0.0,,,
+phi3,P3,full,invariance,relationship,True,5,5,0.0,0.0,1.0,0.0,
+phi3,P3,full,directional,repetition,True,5,5,0.0,0.0,0.0,,0.0
+phi3,P3,full,invariance,repetition,True,5,5,0.0,0.0,0.0,0.0,
+phi3,P3,full,directional,reaction,True,5,5,0.2,0.2,0.0,,0.2
+phi3,P3,full,invariance,reaction,True,5,5,0.0,0.0,0.0,0.0,
+phi3,P3,full,directional,boundary,True,5,5,0.0,0.0,0.0,,0.0
+phi3,P3,full,invariance,boundary,True,5,5,0.0,0.0,0.0,0.0,
+phi3,P3,full,directional,mixed evidence,True,5,5,0.0,0.0,0.0,,0.0
+phi3,P3,full,invariance,mixed evidence,True,5,5,0.2,0.2,0.0,0.2,

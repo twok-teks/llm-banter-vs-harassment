@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.pdf binary
+# Run manifests fingerprint the original input and Python source bytes.
+banter_eval/families.psv -text
+banter_eval/annotation.py -text
+banter_eval/evaluate.py -text

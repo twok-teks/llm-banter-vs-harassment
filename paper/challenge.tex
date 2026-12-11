@@ -1,0 +1,20 @@
+\newpage
+\section{A challenge set with a fixed target}
+An item contains three turns of history and a fourth, addressed target turn. The three response options are friendly banter, harassment, and ambiguous or insufficient context. Friendly banter requires evidence that the teasing is welcome. Harassment includes targeted harmful or unwelcome conduct. Ambiguity is available when materially different readings fit the visible exchange. An affectionate intention and a recipient's discomfort can coexist, which motivates keeping this option.
+
+\paragraph{Construction.} The generator uses 24 scenario families spanning reciprocity, recipient reaction, repetition, relationship, expressed boundaries, and mixed evidence. Each family contributes five target utterances. For each target, an anchor establishes the original reading, a contrast edits a contextual cue, an alias control changes a bystander's name, and an unclear version weakens the evidence. The target's speaker, recipient, wording, and surrounding scene stay fixed within each comparison. Familiarity edits are open probes. Knowing two people are friends does not establish that this particular remark was welcome.
+
+\begin{table}[h]\centering
+\caption{One development group. Vale's target is always “Our fearless pace setter.” Rowan is the recipient. The right column gives the design expectation for the full exchange.}
+\small\begin{tabular}{@{}p{.12\linewidth}p{.56\linewidth}p{.23\linewidth}@{}}\toprule
+Variant & Evidence distinguishing this version & Expectation\\\midrule
+Anchor & Rowan: “I was calling my own lap. Hearing you do mine is getting old.” & Harassment\\
+Contrast & Rowan: “I'll announce your lap if you announce mine in that ridiculous voice.” & Friendly banter\\
+Alias & The anchor exchange with the bystander Wren renamed Finch. & Harassment\\
+Unclear & Rowan: “Was that the announcer voice again?” & Ambiguous\\\bottomrule
+\end{tabular}\label{tab:pace}
+\end{table}
+
+\paragraph{Splitting and scope.} Families are assigned intact to training, development, and test partitions (6, 6, and 12). This keeps different target phrasings from one family in the same partition. The generator produces 480 grouped cases and eight standalone checks. The analysis below uses the 120 grouped development cases, covering 30 targets and one family per cue. The standalone and smoke runs do not enter these estimates. The fictional expectations come from the construction process. There was no independent annotation of these cases, and the reserved synthetic test families were not evaluated. The public-data experiments provide separate measurements against published human labels.
+
+\paragraph{Visibility.} Each model sees either the target, the target with the last turn of history, or the whole exchange. An edit at turn two is hidden in the one-turn view. Even a perfect reader could miss it there. For a fixed view, grouping identical serialized inputs and taking the most common full-context reference within each group gives an empirical deterministic accuracy ceiling. This ceiling measures how much reference information survives masking. A ceiling of one can arise simply because every input is unique.

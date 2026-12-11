@@ -1,0 +1,56 @@
+{
+  "study": "Friendly Banter or Online Harassment? Evaluating Contextual Understanding in Large Language Models",
+  "track": "Behavioral Evaluation and Robustness",
+  "stage": "exploratory development; no preregistration or human reference release",
+  "primary_panel": "paired",
+  "supplemental_panel": "standalone",
+  "target_population": "authored English text interactions, including fictional voice-chat transcripts",
+  "estimand": "Within-model, within-prompt, within-case change from target alone to full history, scored against one full-information human reference per case.",
+  "primary_endpoints": [
+    "P(predicted harassment | adjudicated friendly banter)",
+    "P(predicted harassment | adjudicated harassment)"
+  ],
+  "secondary_endpoints": [
+    "P(predicted friendly banter | adjudicated harassment)",
+    "macro-F1 over the three labels",
+    "ambiguity prediction rate",
+    "exact pair agreement",
+    "directional gain toward the designated class",
+    "invariance failure rate"
+  ],
+  "hypothesis": "Full history will reduce benign flags while preserving harassment detection.",
+  "inference_policy": "Report paired differences and denominators for all specified cells. No noninferiority margin has been validated. Avoid confirmatory preservation claims and post-hoc prompt selection.",
+  "experiments": {
+    "A": "Comparison of full, short, and target-only views of the same case against the same reference.",
+    "B": "Within-group contrast and bystander-alias pairs. For direction, report change in the indicator for the designated class; do not rank ambiguity.",
+    "C": "All three prompts crossed with model and presentation window.",
+    "D": "Identical target with zero, one, or three preceding turns. Record whether the edited cue is visible."
+  },
+  "split_unit": "dialogue template family, stratified by cue type; 6 train, 6 development, 12 held-out families",
+  "resampling_unit": "dialogue template family",
+  "limits": [
+    "Matched dialogs are diagnostic probes. Four variants and five target utterances share family-level wording.",
+    "A family may bundle manifestations of a cue; comparisons across signals are exploratory.",
+    "Full-information accuracy and evidence-limited ambiguity are different questions. Report identical-input reference conflicts.",
+    "The choice codes have a fixed order. First-token scores are model outputs, not calibrated harassment probabilities.",
+    "Synthetic prevalence and moderation error rates cannot estimate platform prevalence or wrongful bans."
+  ],
+  "methods": [
+    "https://aclanthology.org/2020.acl-main.442/",
+    "https://scikit-learn.org/stable/modules/model_evaluation.html",
+    "https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.binomtest.html"
+  ],
+  "local_models": [
+    "https://huggingface.co/TinyLlama/TinyLlama-1.1B-Chat-v1.0",
+    "https://huggingface.co/microsoft/Phi-3-mini-4k-instruct",
+    "https://huggingface.co/unitary/toxic-bert"
+  ],
+  "optional_api": {
+    "model": "gpt-4.1-mini-2025-04-14",
+    "lifecycle": "deprecated snapshot; verify availability and pricing before paid use",
+    "required_permission": "explicit approval for synthetic-only requests and per-run maximum USD; a project-scoped key allowing /v1/chat/completions",
+    "key_source": "https://platform.openai.com/api-keys",
+    "configuration": "OPENAI_API_KEY in the process environment; no secret files are read",
+    "free_alternative": "cached local Phi-3 and TinyLlama"
+  }
+}

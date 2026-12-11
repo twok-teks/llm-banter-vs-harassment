@@ -1,0 +1,21 @@
+{
+  "id": "target-controls",
+  "split": "dev",
+  "panel": "standalone",
+  "models": [
+    "lexical",
+    "tinyllama",
+    "phi3"
+  ],
+  "prompts": [
+    "P1",
+    "P2",
+    "P3"
+  ],
+  "conditions": [
+    "none"
+  ],
+  "seed": 388,
+  "batch_size": 8,
+  "bootstrap": 2000
+}

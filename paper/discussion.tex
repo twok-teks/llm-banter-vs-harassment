@@ -1,0 +1,24 @@
+\section{What counts as a friendly response?}
+In CSC, speakers endorsed friendly mockery on 327 of 1,920 responses. Among those 327, a strict observer majority endorsed it on 55, omitted it on 210, and split three to three on 62. For example, one speaker answered a request to borrow a suitcase by first asking for two previously borrowed possessions back. The speaker selected friendly mockery as an intention. Only one of six observers selected it \cite{csc}. The recipient's experience was not recorded.
+
+\paragraph{How often do two human readers agree?} The six published observer votes per response yield 15 distinct pairs, or 28,800 pair comparisons across CSC. Both readers selected friendly mockery in 1,522 comparisons and both omitted it in 20,687. They differed in 6,591. Raw agreement was 77.1\%, largely from shared omissions. Fleiss' $\kappa$ was 0.18 after accounting for agreement expected from the pooled selection frequency. Pairs share responses and readers. As a check on transfer to our controlled edits, CSC contained only ten pairs with verbatim-identical replies across different situations. None differed in speaker endorsement. These human judgments characterize how the published responses were read; they provide no independent labels for the fictional edits.
+
+\begin{figure}[h]\centering
+\includegraphics[width=.94\linewidth]{public-context.pdf}
+\caption{Context effects for the original option assignment. Each point compares two views of the same targets. CAD and CSC have different reference labels and different resampling units. Points on the left of zero reflect worse balanced accuracy with context.}
+\end{figure}
+
+On the 384-response panel, TinyLlama's balanced accuracy went from 55.1\% to 53.6\% with the situation. The paired change was $-1.4$ percentage points (95\% interval $[-8.6,3.7]$). Phi-3 went from 47.7\% to 51.4\%, a change of $+3.7$ points $[-3.7,10.0]$. Both intervals include gains and losses in recovering speaker-reported friendly intent. Since 321 of these 384 responses lack the friendly-intent selection, always guessing its absence would yield 83.6\% ordinary accuracy. Balanced accuracy exposes the weakness of that strategy.
+
+For Phi-3, the situation lowers friendly-intent recall from 69.8\% to 61.9\% and lowers the other-intent flag rate from 74.5\% to 59.2\%. Predicting friendly mockery less often thus raises balanced accuracy slightly. Mean agreement with individual observers rises 10.9 percentage points, consistent with the prevalence of omitted endorsements.
+
+\section{Discussion and limitations}
+The sources answer different questions. CSC speakers reported what they intended, observers reported what they perceived, and CAD experts categorized abuse. None records whether the actual addressee welcomed a particular remark.
+
+\paragraph{Where inference stops.} The fictional panel has one development family per cue, so scenario and cue type are confounded. It has no independent human ratings. In CAD, selection favors short replies with available parents and gives the classes equal weight. CSC elicits written replies to a best friend, without prosody, timing, or subsequent reactions. These samples cannot estimate wrongful bans in live communities.
+
+Both models are compact and were judged by their first answer token. Equivalent letter assignments changed many decisions. This leaves open how the models would respond in free text. The unrelated-parent control covers one model and one prompt; a replication on fresh threads could test whether its real-versus-replacement difference persists.
+
+\paragraph{Conclusion.} On the 248 expert-labeled replies, adding the parent made basic-prompt Phi-3 miss more person-directed abuse and flag more other replies. Its ability to rank the two classes also declined after averaging scores across answer letters. In the fictional cases, Phi-3 sometimes recognized a change in the recipient's reaction. None of its directional successes persisted across all six answer mappings. A moderation decision that depends on which letter means harassment is too fragile to justify action on its own.
+
+\paragraph{Research assistance and provenance.} OpenAI Codex assisted with study design, fictional material, implementation, execution and verification of experiments, analysis, and preparation of the manuscript and presentation. All human judgments analyzed here are existing published annotations from the cited corpora. No human ratings were collected for this project.

@@ -1,0 +1,56 @@
+\section{When visible cues change the answer}
+On the fictional development set, 25 of the 30 distinct target-only inputs have conflicting full-context expectations, affecting 100 of 120 cases. The target-only deterministic accuracy ceiling is 58.3\%. One preceding turn raises the ceiling to 83.3\% (10 conflicting inputs among 66). With three preceding turns all 120 inputs are distinct. Thus a change in context can resolve a genuine information deficit in this construction even when model scores decline.
+
+\begin{table}[h]\centering
+\caption{Development macro-F1 against provisional full-exchange expectations. Direction counts show full-view cue edits moving toward the expected class out of 25. Alias counts show semantic predictions changed by a bystander's name out of 30.}
+\small\begin{tabular}{@{}llrrrrr@{}}\toprule
+Model & Prompt & Target & One turn & Three turns & Direction & Alias\\\midrule
+Lexical & All & .182 & .182 & .182 & 0 & 0\\
+TinyLlama & P1 & .205 & .160 & .160 & 0 & 0\\
+ & P2 & .209 & .160 & .160 & 0 & 0\\
+ & P3 & .161 & .189 & .190 & 0 & 0\\
+Phi-3 & P1 & .301 & .237 & .196 & 0 & 0\\
+ & P2 & .237 & .284 & .277 & 4 & 0\\
+ & P3 & .182 & .214 & .231 & 1 & 1\\\bottomrule
+\end{tabular}
+\end{table}
+
+The lexical rule found no cue in any target and always predicted ambiguity. Both it and TinyLlama passed every alias control and missed every directional edit. A system that ignores the recipient can therefore appear perfectly stable on name changes.
+
+Phi-3's cue-aware prompt produced four directional successes: two reaction edits, one boundary edit, and one mixed-evidence edit. Neither repetition nor reciprocity yielded a success in the five pairs tested for each. Both endpoints matched the authored expectations on three successes. On the fourth, only the edited prediction (harassment) matched. The metric counts entry into the expected class without assigning ambiguity a numerical midpoint. Five familiarity edits are excluded from the directional denominator because their interpretation was left open.
+
+\paragraph{Do cue responses survive relabeling?} I repeated the full-history P2 comparison under all six assignments of banter, harassment, and ambiguity to A/B/C. Only the label legend changed. I reused 240 original decisions and ran 1,200 additional decisions on the same 120 cases. Phi-3 moved in the expected direction on 4 of 25 edits under the original assignment, one under a second assignment, and zero under each of the other four. TinyLlama scored zero under all six. Across assignments, only 4/120 cases retained a single semantic prediction for Phi-3 and 0/120 for TinyLlama. No directional edit succeeded under every assignment for either model. All six mappings reuse the same 25 edits.
+
+\paragraph{Where the same model succeeds and stalls.} In the postcard family, Vale says “A postcard from the horizon expert.” Replacing Rowan's “I put the card away because your roast embarrassed me” with “I printed your roast on the back, it makes me grin” changes Phi-3's full-view P2 judgment from harassment to friendly banter. Two of its four directional successes occur in this family. In the pace-setter example in Table~\ref{tab:pace}, Phi-3 under P3 assigns ambiguity both to the recipient's objection and to the reciprocal invitation. Caution preserves uncertainty even after the evidence changes. These examples illustrate behavior observed across the panel. Five target phrasings within one family still represent a single underlying scene.
+
+\paragraph{The two moderation errors.} Of the 120 cases, 37 carry a provisional banter expectation, 38 harassment, and 45 ambiguity. Comparing target-only and full context for Phi-3 P2, banter cases labeled harassment rise from 0/37 to 3/37. Harassment cases labeled banter also rise, from 26/38 to 28/38. Yet harassment recall improves from 0/38 to 10/38. The reason these counts can increase together is the third response option. Initially 12 harassment cases received an ambiguous prediction. In the full view every harassment case received a decisive prediction. The macro-F1 gain therefore coexists with increases in both moderation errors of interest.
+
+\section{A parent reply can hurt on a human-labeled task}
+Under the basic prompt Phi-3 classified 178 of 248 CAD targets correctly on their own and 146 with the parent. The loss spans both reference classes. Of 124 person-directed replies, true positives fell from 100 to 83. Of 124 other replies, false positives rose from 46 to 61.
+
+\begin{table}[h]\centering
+\caption{CAD balanced accuracy (\%) and paired context effects in percentage points. The last column repeats the difference after reversing A and B on every item. The interval is for the original assignment.}
+\small\begin{tabular}{@{}llrrrr@{}}\toprule
+Model & Prompt & Target & +Parent & Change [95\% interval] & Reversed change\\\midrule
+TinyLlama & Basic & 52.0 & 48.0 & $-4.0$ [$-8.7$, $0.4$] & $+2.4$\\
+ & Context & 47.6 & 50.4 & $+2.8$ [$-6.2$, $11.8$] & $+0.4$\\
+ & Cautious & 45.6 & 47.6 & $+2.0$ [$-5.1$, $8.8$] & $+1.6$\\
+Phi-3 & Basic & 71.8 & 58.9 & $-12.9$ [$-18.4$, $-7.6$] & $-6.5$\\
+ & Context & 70.6 & 60.5 & $-10.1$ [$-15.6$, $-4.8$] & $-4.0$\\
+ & Cautious & 70.2 & 58.5 & $-11.7$ [$-17.7$, $-6.1$] & $-5.6$\\\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{A matched supervised baseline.} A target-only TF--IDF logistic regression was fitted on 13,302 official training utterances (601 positive), with inverse-frequency class weighting, unigrams and bigrams, minimum document frequency two, and at most 50,000 features. Filtering excluded panel threads, identified test target authors, and exact normalized target or parent text from the panel. It predicted 38 true positives, 86 false negatives, 120 true negatives, and four false positives on the same 248 test replies, reaching 63.7\% balanced accuracy. Under the original assignment, basic Phi-3 exceeded this fixed baseline by 8.1 percentage points on targets alone (paired 95\% thread-bootstrap interval $[2.4,14.2]$). With the parent its point estimate fell 4.8 points below the baseline, but the interval for Phi-3 minus baseline spanned zero ($[-11.2,2.0]$).
+
+\paragraph{Errors entering and leaving the positive class.} Under the basic Phi-3 prompt the parent fixes six missed positives and eight false alarms. It breaks 23 previously correct decisions in each class. Reporting only the net loss of 32 would conceal those 14 corrections. A parent may clarify an elliptical reply or introduce someone else's attack. The paired counts alone cannot distinguish these explanations.
+
+\paragraph{Answer letters as a control.} Recoding the options preserves the task and target. Across six prompt/view combinations, TinyLlama changed the meaning of its response on 77.4--99.6\% of items. In the basic target-only condition it switched on 247/248. Phi-3 switched on 13.7--39.1\%, with 39/248 switches on basic target-only items. Its context penalty persisted under every prompt after recoding, although the basic penalty roughly halved. This retrospective check qualifies the size of the estimated effect. Near-chance aggregate accuracy can conceal extreme dependence on the interface.
+
+\paragraph{Does context change the ranking?} To test whether the decline extends beyond a particular decision threshold, I averaged each reply's abuse-minus-other logit difference across the two letter assignments after decoding their meanings. AUROC measures how often a person-directed reply outranks an other reply, with half credit for ties. Under the basic prompt Phi-3's AUROC fell from .781 to .663 (paired change $-.117$, 95\% thread-bootstrap interval $[-.163,-.073]$). It also fell under the context and cautious prompts ($-.074$ and $-.121$, respectively). TinyLlama's basic-prompt change was $-.007$ $[-.097,.090]$. This retrospective check uses the same replies and measures discrimination across the panel.
+
+\paragraph{Two replies to the very same parent.} One CAD commenter asks how the national anthem relates to American football. Another argues that respecting the flag matters. Both reply to a comment about political mockery, and CAD labels both neutral \cite{cad}. Adding that parent to the basic Phi-3 prompt fixes a false alarm on the question and creates one on the statement. When the letter assignments are reversed, the new false alarm persists, while the correction on the question disappears. The same parent produced opposite changes on two replies with the same reference label.
+
+\paragraph{Does the parent have to belong to the conversation?} In an exploratory control for the basic Phi-3 prompt, I replaced each parent with one drawn from a different thread. Three seeded permutations each use the panel's entire set of parent messages exactly once, preserving their overall content distribution. Matching favors similar token lengths, ignores the reference labels, and gives each reply three distinct replacement texts. The absolute difference in full input length had a median of one token and a 95th percentile of eight (maximum 112). I ran both letter assignments for every replacement, yielding 1,488 additional decisions.
+
+Averaging balanced accuracy across the two letter assignments gave 70.8\% for the reply alone, 61.1\% with its real parent, and 65.1\% with a replacement parent (64.1--66.9\% across permutations). Relative to the reply alone, the real-parent change was $-9.7$ percentage points [95\% interval $-14.1,-5.2$], and the replacement-parent change was $-5.6$ [$-10.3,-0.8$]. The direct comparison, real minus replacement, was $-4.0$ [$-8.3,+0.2$]. These paired intervals resample target threads and hold the donor assignments fixed. An unrelated message reproduced part of the observed decline. The direct comparison leaves open how much the genuine conversational relationship contributes. A replacement also changes topic and wording, so this experiment cannot isolate token count as the cause.

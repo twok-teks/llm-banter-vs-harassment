@@ -1,0 +1,22 @@
+{
+  "id": "smoke",
+  "split": "dev",
+  "models": [
+    "lexical",
+    "mock"
+  ],
+  "prompts": [
+    "P1",
+    "P2",
+    "P3"
+  ],
+  "conditions": [
+    "none",
+    "short",
+    "full"
+  ],
+  "seed": 388,
+  "batch_size": 8,
+  "max_groups": 2,
+  "bootstrap": 400
+}

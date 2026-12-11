@@ -1,0 +1,57 @@
+{
+  "cad": {
+    "title": "Introducing CAD: the Contextual Abuse Dataset",
+    "attribution": "Vidgen, Nguyen, Margetts, Rossini and Tromble (2021)",
+    "version": "CAD v1.1, data/cad_v1_1.tsv, Zenodo 4881008",
+    "source": "https://doi.org/10.5281/zenodo.4881008",
+    "documentation": "https://github.com/dongpng/cad_naacl2021",
+    "license": "CC BY 4.0",
+    "access": "public, attribution required",
+    "file": "cad.zip",
+    "url": "https://zenodo.org/records/4881008/files/data.zip?download=1",
+    "sha256": "69f5ed2fd7b40de21fe54c620549f0be6c34eaf55b8de06ff481cabe3e9476d2",
+    "labels": "Neutral, IdentityDirectedAbuse, AffiliationDirectedAbuse, PersonDirectedAbuse, CounterSpeech, Slur; multiple entries may annotate one utterance.",
+    "context": "thread and parent identifiers; deleted or missing ancestors possible",
+    "limitations": "Expert labels of abuse on Reddit do not measure mutual teasing. Users can recur across threads. v1.1 corrects annotations for 95 entries."
+  },
+  "convabuse": {
+    "title": "ConvAbuse",
+    "attribution": "Cercas Curry, Abercrombie and Rieser (2021)",
+    "version": "c0a9469f48956e868276c605d499010ea3c7c0d0",
+    "license": "CC BY 4.0",
+    "source": "https://github.com/amandacurry/convabuse",
+    "access": "public, attribution required; Alana transcripts withheld",
+    "file": "convabuse.csv",
+    "url": "https://raw.githubusercontent.com/amandacurry/convabuse/c0a9469f48956e868276c605d499010ea3c7c0d0/1_full/ConvAbuseEMNLPfull.csv",
+    "sha256": "c054ed30375651cd234930eada705fee6fcad79f86bdca45c1e557284b6b1af4",
+    "labels": "Per-annotator one-hot ratings: 1 nonabusive, 0 ambiguous, -1 mild, -2 strong, -3 very strong abuse.",
+    "context": "previous agent/user and current agent; no stable participant ID",
+    "limitations": "User-to-bot discourse; repeat judgments and disagreement retained. Absence of abuse does not identify banter."
+  },
+  "hatecheck": {
+    "title": "HateCheck",
+    "attribution": "Röttger et al. (2021)",
+    "version": "3490854f969111a32c55c05f0d9788b471337fa9",
+    "license": "CC BY 4.0",
+    "source": "https://github.com/paul-rottger/hatecheck-data",
+    "access": "public, attribution required",
+    "file": "hatecheck.csv",
+    "url": "https://raw.githubusercontent.com/paul-rottger/hatecheck-data/3490854f969111a32c55c05f0d9788b471337fa9/test_suite_cases.csv",
+    "sha256": "ecf0dc1e93fccc90b6f880e632b19e635c0f0a68b3157915a9e20b6938f121cf",
+    "labels": "hateful/non-hateful author labels retained after at least four of five annotators agreed",
+    "context": "single texts with template and reference IDs",
+    "limitations": "Tests hate speech, not conversational intent; templates make random row splits inappropriate."
+  },
+  "conda": {
+    "title": "CONDA",
+    "attribution": "Weld et al. (2021)",
+    "version": "3fb90675f881079c85c1de1f25df1bf8d521194f",
+    "source": "https://github.com/usydnlp/CONDA",
+    "license": null,
+    "access": "Public repository; upstream data-use license unverified. No ingestion.",
+    "labels": "Explicit toxicity, implicit toxicity, action, other; token-level slots",
+    "context": "ordered Dota 2 match chat",
+    "limitations": "Game-specific intent labels; test labels withheld, no recipient consent label.",
+    "reported_n": "approximately 45,000 utterances"
+  }
+}

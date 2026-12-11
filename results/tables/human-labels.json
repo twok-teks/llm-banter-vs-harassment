@@ -1,0 +1,24 @@
+{
+  "responses": 1920,
+  "observer_votes": 11520,
+  "votes_by_number_endorsing": {
+    "0": 925,
+    "1": 474,
+    "2": 250,
+    "3": 167,
+    "4": 71,
+    "5": 30,
+    "6": 3
+  },
+  "reader_pair_comparisons": 28800,
+  "both_selected": 1522,
+  "both_omitted": 20687,
+  "disagree": 6591,
+  "raw_agreement": 0.7711458333333333,
+  "fleiss_kappa": 0.17851880298247652,
+  "exact_text_cross_situation_pairs": 10,
+  "exact_text_cross_situation_distinct_wordings": 6,
+  "exact_text_cross_situation_different_speaker_intent": 0,
+  "cad_replies": 248,
+  "csc_source_sha256": "b0af29a9b64213eaa188812bbad18f663e21ff2618f1c720941c6ac0a0d06fb8"
+}

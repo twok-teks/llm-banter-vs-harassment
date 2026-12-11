@@ -1,0 +1,37 @@
+{
+  "n": 248,
+  "threads": 100,
+  "new_predictions": 1488,
+  "scores": [
+    0.7076612903225807,
+    0.6108870967741935,
+    0.6411290322580645,
+    0.6431451612903225,
+    0.6693548387096774
+  ],
+  "unrelated": 0.6512096774193549,
+  "absolute_input_token_difference": [
+    1.0,
+    8.0,
+    112.0
+  ],
+  "contrasts": {
+    "real_minus_target": [
+      -0.09677419354838723,
+      -0.14120995008782572,
+      -0.05249745646035386
+    ],
+    "unrelated_minus_target": [
+      -0.05645161290322587,
+      -0.10289663682277318,
+      -0.008043018253041172
+    ],
+    "real_minus_unrelated": [
+      -0.040322580645161366,
+      -0.08298228554212758,
+      0.002221956033875556
+    ]
+  },
+  "bootstrap": "Paired target-thread resampling, conditional on three fixed donor permutations",
+  "predictions_hash": "d86b14ec27a3b8b3a57454530b966575c4fb64ff2d5f613fd75b356b4758be43"
+}

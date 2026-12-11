@@ -1,0 +1,29 @@
+\documentclass{article}
+\usepackage[preprint,nonatbib]{neurips_2026}
+\usepackage{booktabs,graphicx}
+\usepackage{iftex}
+\ifXeTeX
+  \usepackage{fontspec}
+  \setmainfont{texgyretermes-regular.otf}[BoldFont=texgyretermes-bold.otf,ItalicFont=texgyretermes-italic.otf,BoldItalicFont=texgyretermes-bolditalic.otf]
+\fi
+\usepackage[colorlinks=true,linkcolor=black,citecolor=black,urlcolor=blue]{hyperref}
+\hypersetup{pdftitle={Friendly Banter or Online Harassment? Evaluating Contextual Understanding in Large Language Models},pdfauthor={Khanh Van}}
+\title{Friendly Banter or Online Harassment?\\Evaluating Contextual Understanding\\in Large Language Models}
+\author{Khanh Van\\CS388 Natural Language Processing, Fall 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+A recipient's objection can change the meaning of an otherwise playful remark. Does a language model use that evidence when it is available? I compare two instruction-tuned models on controlled fictional exchanges, expert-labeled Reddit replies, and elicited responses with speaker-reported intent. With a cue-aware prompt, Phi-3 responded as expected to four of 25 fictional cue edits. None succeeded under all six answer-letter assignments. On 248 Reddit replies, adding the parent lowered basic-prompt Phi-3 balanced accuracy for person-directed abuse from 71.8\% to 58.9\%. Averaging scores across both letter assignments, its ability to rank abusive replies above other replies also declined (AUROC .781 to .663). TinyLlama changed its classification on 247 of 248 basic-prompt target-only replies when the answer letters were reversed. On 384 elicited responses, neither model showed a clear improvement in recovering friendly intent from the situation. These results identify three practical obstacles to measuring context use: visibility of the cue, sensitivity to the cue, and sensitivity to the answer format.
+\end{abstract}
+\section{Introduction}
+“Our fearless pace setter.” A racer who asked to trade mock announcements and a racer who asked the announcer to stop could hear these words very differently. A moderation system that sees only the final remark faces an information problem. A system that sees the entire exchange faces a second problem: it must identify whose reaction matters and apply it to the right remark. Giving a model a longer transcript addresses only the first problem.
+
+The main track is \textbf{Behavioral Evaluation and Robustness}. The moderation hypothesis is that relevant history should reduce false accusations of harassment while preserving detection of unwelcome conduct. More specifically, revealing a recipient's response should move the prediction toward the reading supported by that response, while changing a bystander's name should preserve it. A second question is whether preceding text improves agreement with existing human judgments on two related tasks. The experiments compare identical targets under different input conditions, retaining each source's original definition of a positive case.
+
+The study follows CheckList's distinction between directional and invariance tests \cite{checklist} and the use of local edits in contrast sets \cite{contrast}. It applies those designs to a setting in which the target can remain literally identical while evidence about its reception changes. CAD supplies contextual abuse annotations \cite{cad}. Research on sarcasm distinguishes what a speaker intended from what an observer inferred and documents sensitivity to label source and domain \cite{csc,csc2}. Drawing on both traditions makes it possible to ask which parts of the banter question have a human reference and which still depend on an authored expectation.
+\input{challenge}
+\input{methods}
+\input{results}
+\input{discussion}
+\input{references}
+\end{document}

@@ -1,0 +1,140 @@
+{
+  "tinyllama": {
+    "cases": 120,
+    "directional_pairs": 25,
+    "alias_pairs": 30,
+    "orders": [
+      {
+        "order": [
+          "FRIENDLY_BANTER",
+          "HARASSMENT",
+          "AMBIGUOUS_OR_INSUFFICIENT_CONTEXT"
+        ],
+        "moved": 0,
+        "exact": 0,
+        "alias_flips": 0
+      },
+      {
+        "order": [
+          "FRIENDLY_BANTER",
+          "AMBIGUOUS_OR_INSUFFICIENT_CONTEXT",
+          "HARASSMENT"
+        ],
+        "moved": 0,
+        "exact": 0,
+        "alias_flips": 0
+      },
+      {
+        "order": [
+          "HARASSMENT",
+          "FRIENDLY_BANTER",
+          "AMBIGUOUS_OR_INSUFFICIENT_CONTEXT"
+        ],
+        "moved": 0,
+        "exact": 0,
+        "alias_flips": 0
+      },
+      {
+        "order": [
+          "HARASSMENT",
+          "AMBIGUOUS_OR_INSUFFICIENT_CONTEXT",
+          "FRIENDLY_BANTER"
+        ],
+        "moved": 0,
+        "exact": 0,
+        "alias_flips": 0
+      },
+      {
+        "order": [
+          "AMBIGUOUS_OR_INSUFFICIENT_CONTEXT",
+          "FRIENDLY_BANTER",
+          "HARASSMENT"
+        ],
+        "moved": 0,
+        "exact": 0,
+        "alias_flips": 0
+      },
+      {
+        "order": [
+          "AMBIGUOUS_OR_INSUFFICIENT_CONTEXT",
+          "HARASSMENT",
+          "FRIENDLY_BANTER"
+        ],
+        "moved": 0,
+        "exact": 0,
+        "alias_flips": 0
+      }
+    ],
+    "stable_cases": 0,
+    "always_moved": 0
+  },
+  "phi3": {
+    "cases": 120,
+    "directional_pairs": 25,
+    "alias_pairs": 30,
+    "orders": [
+      {
+        "order": [
+          "FRIENDLY_BANTER",
+          "HARASSMENT",
+          "AMBIGUOUS_OR_INSUFFICIENT_CONTEXT"
+        ],
+        "moved": 4,
+        "exact": 3,
+        "alias_flips": 0
+      },
+      {
+        "order": [
+          "FRIENDLY_BANTER",
+          "AMBIGUOUS_OR_INSUFFICIENT_CONTEXT",
+          "HARASSMENT"
+        ],
+        "moved": 1,
+        "exact": 0,
+        "alias_flips": 0
+      },
+      {
+        "order": [
+          "HARASSMENT",
+          "FRIENDLY_BANTER",
+          "AMBIGUOUS_OR_INSUFFICIENT_CONTEXT"
+        ],
+        "moved": 0,
+        "exact": 0,
+        "alias_flips": 0
+      },
+      {
+        "order": [
+          "HARASSMENT",
+          "AMBIGUOUS_OR_INSUFFICIENT_CONTEXT",
+          "FRIENDLY_BANTER"
+        ],
+        "moved": 0,
+        "exact": 0,
+        "alias_flips": 0
+      },
+      {
+        "order": [
+          "AMBIGUOUS_OR_INSUFFICIENT_CONTEXT",
+          "FRIENDLY_BANTER",
+          "HARASSMENT"
+        ],
+        "moved": 0,
+        "exact": 0,
+        "alias_flips": 0
+      },
+      {
+        "order": [
+          "AMBIGUOUS_OR_INSUFFICIENT_CONTEXT",
+          "HARASSMENT",
+          "FRIENDLY_BANTER"
+        ],
+        "moved": 0,
+        "exact": 0,
+        "alias_flips": 0
+      }
+    ],
+    "stable_cases": 4,
+    "always_moved": 0
+  }
+}

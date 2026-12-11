@@ -1,0 +1,46 @@
+{
+  "tfidf": {
+    "provider": "human_trained_linear",
+    "id": "tfidf-logistic-regression",
+    "revision": "1"
+  },
+  "lexical": {
+    "provider": "lexical",
+    "id": "target-lexicon",
+    "revision": "1"
+  },
+  "mock": {
+    "provider": "mock",
+    "id": "always-ambiguous",
+    "revision": "1"
+  },
+  "tinyllama": {
+    "provider": "hf",
+    "id": "TinyLlama/TinyLlama-1.1B-Chat-v1.0",
+    "revision": "fe8a4ea1ffedaf415f4da2f062534de366a451e6",
+    "license": "Apache-2.0"
+  },
+  "phi3": {
+    "provider": "hf",
+    "id": "microsoft/Phi-3-mini-4k-instruct",
+    "revision": "f39ac1d28e925b323eae81227eaba4464caced4e",
+    "license": "MIT"
+  },
+  "api": {
+    "provider": "openai",
+    "id": "gpt-4.1-mini-2025-04-14",
+    "revision": "2025-04-14",
+    "input_per_million_usd": 0.4,
+    "output_per_million_usd": 1.6,
+    "pricing_url": "https://developers.openai.com/api/docs/models/gpt-4.1-mini",
+    "pricing_checked": "2026-11-27",
+    "max_output_tokens": 160,
+    "timeout_s": 45
+  },
+  "toxicbert": {
+    "provider": "native_score",
+    "id": "unitary/toxic-bert",
+    "revision": "4d6c22e74ba2fdd26bc4f7238f50766b045a0d94",
+    "license": "Apache-2.0"
+  }
+}
